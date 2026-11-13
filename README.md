@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/sanket-dev1/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/sanket-dev1/LeetCode/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/sanket-dev1/LeetCode/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Binary Search
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/sanket-dev1/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/sanket-dev1/LeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/sanket-dev1/LeetCode/tree/master/2108-find-first-palindromic-string-in-the-array) |
 ## Hash Table
