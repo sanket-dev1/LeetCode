@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/sanket-dev1/LeetCode/tree/master/0069-sqrtx) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/sanket-dev1/LeetCode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/sanket-dev1/LeetCode/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Greedy
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/sanket-dev1/LeetCode/tree/master/0069-sqrtx) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/sanket-dev1/LeetCode/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Sorting
 |  |
@@ -145,4 +147,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/sanket-dev1/LeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/sanket-dev1/LeetCode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
