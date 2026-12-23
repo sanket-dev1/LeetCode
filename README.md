@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sanket-dev1/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0200-number-of-islands](https://github.com/sanket-dev1/LeetCode/tree/master/0200-number-of-islands) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/sanket-dev1/LeetCode/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/sanket-dev1/LeetCode/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Binary Search
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0129-sum-root-to-leaf-numbers](https://github.com/sanket-dev1/LeetCode/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/sanket-dev1/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/sanket-dev1/LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
+| [0200-number-of-islands](https://github.com/sanket-dev1/LeetCode/tree/master/0200-number-of-islands) |
 | [0257-binary-tree-paths](https://github.com/sanket-dev1/LeetCode/tree/master/0257-binary-tree-paths) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/sanket-dev1/LeetCode/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/sanket-dev1/LeetCode/tree/master/0404-sum-of-left-leaves) |
@@ -92,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/sanket-dev1/LeetCode/tree/master/0100-same-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/sanket-dev1/LeetCode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/sanket-dev1/LeetCode/tree/master/0112-path-sum) |
+| [0200-number-of-islands](https://github.com/sanket-dev1/LeetCode/tree/master/0200-number-of-islands) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/sanket-dev1/LeetCode/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/sanket-dev1/LeetCode/tree/master/0404-sum-of-left-leaves) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/sanket-dev1/LeetCode/tree/master/0530-minimum-absolute-difference-in-bst) |
@@ -157,4 +160,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0841-keys-and-rooms](https://github.com/sanket-dev1/LeetCode/tree/master/0841-keys-and-rooms) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/sanket-dev1/LeetCode/tree/master/0200-number-of-islands) |
+## Matrix
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/sanket-dev1/LeetCode/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
